@@ -1,4 +1,4 @@
-# **SIGN UP PAGE:**
+# **SIGN UP PAGE**
 
 The Customer Sign Up page contains three pieces of information in order to create an account: 
 **1. Name**
